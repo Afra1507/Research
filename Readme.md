@@ -471,33 +471,6 @@ exam-scheduling-system/
 │   ├── er-diagrams/
 │   └── thesis/
 └── README.md
-```
-
----
-
-## 15. Glossary
-
-| Term | Definition |
-|---|---|
-| **CSP** | Constraint Satisfaction Problem — a mathematical problem defined by variables, domains, and constraints |
-| **GA** | Genetic Algorithm — a metaheuristic optimisation technique inspired by natural selection |
-| **DSR** | Design Science Research — a research paradigm emphasising artefact creation and evaluation |
-| **SUS** | System Usability Scale — a standardised 10-item questionnaire for measuring usability |
-| **RLS** | Row Level Security — PostgreSQL feature enforcing access control at the row level |
-| **3NF** | Third Normal Form — a database normalisation standard eliminating transitive dependencies |
-| **Hard constraint** | A constraint that must not be violated (e.g., no student conflicts) |
-| **Soft constraint** | A constraint that should be satisfied where possible (e.g., balanced staff duties) |
-| **USJ** | University of Sri Jayewardenepura |
-| **HEI** | Higher Education Institution |
-| **ICTER** | International Conference on Technology for Education (target venue) |
-| **SLAAI** | Sri Lanka Association for Artificial Intelligence (target venue) |
-
----
-
-> **Document Status:** Research Proposal v2 — Submitted 30 May 2026
-> **Next Steps:** Supervisor review → Ethics clearance → Phase 1 data acquisition begins Week 1–2
-> **Contact:** A.B.Z. Hussain (Index: AS2022468), Department of Computer Science, Faculty of Computing, University of Sri Jayewardenepura
-
 ---
 
 *This README is a faithful reconstruction of the research proposal content for repository documentation purposes. All sections, tables, parameters, and references from the original document are preserved.*
